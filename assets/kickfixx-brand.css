@@ -1,0 +1,6 @@
+:root{--kickfixx-blue:#00B8FF;--text:#FFFFFF;--bg:#0A0A0A}
+.kx-btn{background:var(--kickfixx-blue);color:#000;font-weight:700;border:0;border-radius:12px;padding:12px 16px;cursor:pointer}
+.kx-btn:hover{filter:brightness(1.05)}
+.kx-accent{color:var(--kickfixx-blue)}
+.kx-border{border-color:var(--kickfixx-blue)!important}
+header.site-header{background:#0A0A0A}
